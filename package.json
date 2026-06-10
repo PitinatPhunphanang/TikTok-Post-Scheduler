@@ -1,0 +1,16 @@
+{
+  "name": "tikscheduling-root",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "build:all": "npm run build --workspaces --if-present",
+    "dev:frontend": "npm run dev -w apps/frontend",
+    "dev:gateway": "npm run start:dev -w apps/api-gateway",
+    "dev:post": "npm run start:dev -w apps/post-service",
+    "dev:scheduler": "npm run start:dev -w apps/scheduler-service"
+  }
+}
